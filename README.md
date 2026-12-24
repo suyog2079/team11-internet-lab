@@ -4,7 +4,10 @@
 - Utsav Raj Shrestha (079BCT094)
 
 ### VM IPs:
-lo               UNKNOWN        127.0.0.1/8 ::1/128 
-enp1s0           UP             192.168.122.72/24 fe80::635e:4d1c:72b9:e88/64 
-enp2s0           UP             192.168.56.10/24 192.168.56.20/24 192.168.56.30/24 fe80::5054:ff:fe0f:564c/64 
-docker0          DOWN           172.17.0.1/16 
+| Machine / Service | Hostname | IP Address |
+|---|---|---|
+| Ubuntu host | Host machine | `192.168.56.1` |
+| VM1 – DNS | `ns1.team11.bct.lab` | `192.168.56.10` |
+| VM1 – Web | `web.team11.bct.lab` | `192.168.56.20` |
+| VM1 – Mail | `mail.team11.bct.lab` | `192.168.56.30` |
+| VM2 – DNS | `ns2.team11.bct.lab` | `192.168.56.11` |
